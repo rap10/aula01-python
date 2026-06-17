@@ -1,0 +1,16 @@
+#PEDINDO OS DADOS PARA POR O USUÁRIO
+NOME = input("QUAL É O SEU NOME?")
+SOBRENOME = input("QUAL ÉO SEU SOBRENOME?")
+IDADE = input("QUAL É A SUA IDADE?")
+
+#IMPRIMINDO UMA MENSAGEM PERSONALIZADA NA TELA
+print("-----------------")
+print("OLÁ", NOME,SOBRENOME,"!")
+print("QUE LEGAL SABER QUE VOCÊ TEM",IDADE, "ANOS E ESTÁ APRENDENDO PYTHON")
+print("-----------------")
+
+
+
+
+
+
